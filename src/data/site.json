@@ -1,0 +1,78 @@
+{
+  "name": "Bracken Vale Property Care",
+  "tagline": "Property repairs planned around your home",
+  "description": "Describe the work and where it needs doing so we can discuss the next step.",
+  "theme": {
+    "preset": "practical-contrast"
+  },
+  "header_layout": "standard",
+  "footer_layout": "columns",
+  "mobile_call_bar": true,
+  "nav": [
+    {
+      "label": "Explore",
+      "children": [
+        {
+          "label": "Services",
+          "link": "/services/"
+        },
+        {
+          "label": "Areas we cover",
+          "link": "/areas-we-cover/"
+        },
+        {
+          "label": "Our work",
+          "link": "/our-work/"
+        },
+        {
+          "label": "Accreditations",
+          "link": "/accreditations/"
+        }
+      ]
+    },
+    {
+      "label": "Get a quote",
+      "link": "/get-a-quote/"
+    },
+    {
+      "label": "About",
+      "link": "/about/"
+    },
+    {
+      "label": "Contact",
+      "link": "/contact/"
+    }
+  ],
+  "main_action": {
+    "label": "Ask for a quote",
+    "link": "/get-a-quote/"
+  },
+  "contact": {},
+  "footer": {
+    "text": "Bracken Vale Property Care is a fictional example.",
+    "columns": [
+      {
+        "title": "Site information",
+        "links": [
+          {
+            "label": "Privacy",
+            "link": "/privacy/"
+          },
+          {
+            "label": "Terms",
+            "link": "/terms/"
+          },
+          {
+            "label": "Accessibility",
+            "link": "/accessibility/"
+          }
+        ]
+      }
+    ]
+  },
+  "areas": [
+    {
+      "label": "[fill in: verified town or postcode]"
+    }
+  ]
+}
