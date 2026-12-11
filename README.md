@@ -2,6 +2,8 @@
 
 A fictional starting point for the trades and home services design family. Everything about Bracken Vale Property Care is made up: replace it all before you publish.
 
+<p align="center"><strong><a href="https://sebharmsworth.github.io/unremarkable-04-trades-and-home-services/">View the live demo</a></strong> · <a href="https://github.com/SebHarmsworth/unremarkable-04-trades-and-home-services/generate">Use this template</a></p>
+
 <p align="center">
   <img src="docs/screenshots/desktop.png" alt="Bracken Vale Property Care home page on a laptop" width="72%">
   <img src="docs/screenshots/phone.png" alt="Bracken Vale Property Care home page on a phone" width="22%">
