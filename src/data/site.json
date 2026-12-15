@@ -1,7 +1,7 @@
 {
   "name": "Bracken Vale Property Care",
-  "tagline": "Property repairs planned around your home",
-  "description": "Describe the work and where it needs doing so we can discuss the next step.",
+  "tagline": "Heating, plumbing, electrics and repairs in Market Harborough",
+  "description": "Gas Safe engineers, electricians and plumbers covering Market Harborough and nearby villages. Call for a free quote and a same-day reply.",
   "theme": {
     "preset": "practical-contrast"
   },
@@ -31,7 +31,7 @@
       ]
     },
     {
-      "label": "Get a quote",
+      "label": "Free visit",
       "link": "/get-a-quote/"
     },
     {
@@ -44,10 +44,15 @@
     }
   ],
   "main_action": {
-    "label": "Ask for a quote",
-    "link": "/get-a-quote/"
+    "label": "Call 01632 960387",
+    "link": "tel:01632960387"
   },
-  "contact": {},
+  "contact": {
+    "email": "quotes@brackenvale.example",
+    "phone": "01632 960387",
+    "address": "Unit 3, Foxton Road Yard, Market Harborough LE16 7QT",
+    "hours": "Monday to Friday 7:30am to 5:30pm, Saturday 8am to 12 noon; emergency call-outs same day"
+  },
   "footer": {
     "text": "Bracken Vale Property Care is a fictional example.",
     "columns": [
@@ -72,7 +77,67 @@
   },
   "areas": [
     {
-      "label": "[fill in: verified town or postcode]"
+      "label": "Market Harborough"
+    },
+    {
+      "label": "Great Bowden"
+    },
+    {
+      "label": "Kibworth"
+    },
+    {
+      "label": "Fleckney"
+    },
+    {
+      "label": "Husbands Bosworth"
+    },
+    {
+      "label": "Foxton"
+    },
+    {
+      "label": "Lutterworth"
+    },
+    {
+      "label": "Desborough"
     }
-  ]
+  ],
+  "motion": "subtle",
+  "business": {
+    "type": "GeneralContractor",
+    "street_address": "Unit 3, Foxton Road Yard",
+    "locality": "Market Harborough",
+    "region": "Leicestershire",
+    "postal_code": "LE16 7QT",
+    "country": "GB",
+    "hours": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "07:30",
+        "closes": "17:30"
+      },
+      {
+        "days": [
+          "Saturday"
+        ],
+        "opens": "08:00",
+        "closes": "12:00"
+      }
+    ],
+    "price_range": "££",
+    "legal": {
+      "registered_name": "[fill in: registered company name | example: Bracken Vale Property Care Ltd]",
+      "company_number": "[fill in: Companies House number | example: 00000000]",
+      "registered_office": "[fill in: registered office | example: Unit 3, Foxton Road Yard, Market Harborough LE16 7QT]",
+      "registered_in": "[fill in: where registered | example: England and Wales]",
+      "vat_number": "[fill in: VAT number, if registered | example: GB 000 0000 00]",
+      "regulator": "[fill in: registers you belong to | example: Gas Safe Register; NICEIC; TrustMark]",
+      "registration_number": "[fill in: Gas Safe business number | example: 000000]"
+    }
+  }
 }
